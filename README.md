@@ -2,7 +2,7 @@
 
 SentinelX is a Python-based cybersecurity desktop application designed to monitor file activity and identify suspicious behavior.
 
-## Features
+## Features 
 - Security monitoring dashboard
 - File activity monitoring
 - Suspicious activity detection
